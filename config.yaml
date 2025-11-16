@@ -1,0 +1,31 @@
+# Configuration for forex-alert-system
+# Replace placeholders with your real values or set environment variables and load them in main.py
+
+pushbullet:
+  access_token: "o.5QMWimWvnlkY5bxSdkPtYROOG3Wrat5W"  # replace with env or secure storage in production
+
+telegram:
+  bot_token: "8244550979:AAHWr3a9Ph8yHyHdGgzdHg4fltdZUzLHFqg"
+  chat_id: "6591548846"
+
+forex:
+  api_key: "demo"
+  pairs:
+    - "EUR/USD"
+    - "GBP/USD"
+    - "USD/JPY"
+    - "AUD/USD"
+    - "USD/CAD"
+  interval: "5min"
+
+# How often the main loop checks (seconds)
+check_interval_seconds: 60
+
+api:
+  provider: "twelvedata"
+
+alerts:
+  cooldown_minutes: 60
+
+logging:
+  level: "INFO"

@@ -1,0 +1,15 @@
+# Which patterns are enabled and their parameters
+patterns:
+  - name: "RSI under 30"
+    enabled: true
+    params:
+      rsi_period: 14
+  - name: "EMA9>EMA21"
+    enabled: true
+    params:
+      fast: 9
+      slow: 21
+  - name: "20-high breakout"
+    enabled: true
+    params:
+      lookback: 20
